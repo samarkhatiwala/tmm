@@ -166,7 +166,7 @@ class context(object):
         return self
 
     def exit(self):
-        # explicitly unset PETSC_DIR incase we re-use build enviroment with --no-build-isolation
+        # explicitly unset PETSC_DIR incase we re-use build environment with --no-build-isolation
         os.environ.pop("PETSC_DIR", None)
         sys.argv[:] = self.sys_argv
         os.chdir(self.wdir)
